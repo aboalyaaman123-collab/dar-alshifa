@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="دار الشفاء للحجامة - خدمات الحجامة الجافة والرطبة والكايروبراكتيك على الطريقة النبوية. احجز موعدك الآن.">
+<meta name="keywords" content="حجامة, حجامة إسلامية, طب نبوي, حجامة جافة, حجامة رطبة, كايروبراكتيك">
+<title>دار الشفاء | الحجامة الإسلامية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green-dark: #1a4731;
+    --green-mid: #2d6a4f;
+    --green-light: #52b788;
+    --green-pale: #b7e4c7;
+    --green-mist: #d8f3dc;
+    --cream: #f8f9f0;
+    --white: #ffffff;
+    --gold: #c9a84c;
+    --gold-light: #f0d080;
+    --text-dark: #1a2e1a;
+    --text-mid: #3d5a3e;
+    --text-light: #6b8f71;
+    --shadow: rgba(26,71,49,0.15);
+    --shadow-lg: rgba(26,71,49,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Tajawal', 'Noto Naskh Arabic', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+    line-height: 1.7;
+  }
+
+  /* ===== NAVBAR ===== */
+  .navbar {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    background: rgba(26,71,49,0.97);
+    backdrop-filter: blur(12px);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+    box-shadow: 0 2px 20px var(--shadow-lg);
+  }
+  .navbar-brand {
+    display: flex; align-items: center; gap: 0.7rem;
+    text-decoration: none;
+  }
+  .brand-icon {
+    width: 42px; height: 42px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+  }
+  .brand-text { color: var(--white); }
+  .brand-text .title { font-size: 1.1rem; font-weight: 700; }
+  .brand-text .sub { font-size: 0.7rem; opacity: 0.75; display: block; }
+  .nav-links {
+    display: flex; gap: 1.8rem; list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.85); text-decoration: none;
+    font-size: 0.9rem; font-weight: 500;
+    transition: color 0.2s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -4px; right: 0;
+    width: 0; height: 2px; background: var(--gold);
+    transition: width 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), #b8952a);
+    color: var(--green-dark) !important;
+    padding: 0.5rem 1.2rem !important;
+    border-radius: 25px;
+    font-weight: 700 !important;
+  }
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px;
+    cursor: pointer; padding: 5px;
+  }
+  .hamburger span {
+    display: block; width: 25px; height: 2px;
+    background: white; transition: 0.3s;
+  }
+  .mobile-menu {
+    display: none; position: fixed; top: 70px; right: 0;
+    width: 100%; background: var(--green-dark);
+    padding: 1.5rem; flex-direction: column; gap: 1rem;
+    z-index: 999; box-shadow: 0 10px 30px var(--shadow-lg);
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: white; text-decoration: none; font-size: 1rem;
+    padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 50%, #1a5c3a 100%);
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    padding-top: 70px;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0; opacity: 0.06;
+    background-image: 
+      radial-gradient(circle at 20% 50%, var(--green-light) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, var(--gold) 0%, transparent 40%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.3'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    text-align: center; padding: 2rem;
+    max-width: 800px; animation: fadeUp 1s ease;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(201,168,76,0.2); border: 1px solid rgba(201,168,76,0.5);
+    color: var(--gold-light); padding: 0.4rem 1.2rem;
+    border-radius: 30px; font-size: 0.85rem; margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900; color: var(--white);
+    line-height: 1.25; margin-bottom: 1rem;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+  .hero h1 span { color: var(--gold-light); }
+  .hero-hadith {
+    font-family: 'Noto Naskh Arabic', serif;
+    font-size: 1.05rem; color: rgba(255,255,255,0.75);
+    font-style: italic; margin-bottom: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    border-right: 3px solid var(--gold);
+    text-align: right; max-width: 600px; margin-inline: auto;
+  }
+  .hero-hadith-ref {
+    font-size: 0.8rem; color: var(--gold-light);
+    margin-bottom: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem; color: rgba(255,255,255,0.8);
+    margin-bottom: 2.5rem;
+  }
+  .hero-btns {
+    display: flex; gap: 1rem; justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), #b8952a);
+    color: var(--green-dark); padding: 0.9rem 2.2rem;
+    border-radius: 50px; font-weight: 700; font-size: 1rem;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(201,168,76,0.4);
+    font-family: 'Tajawal', sans-serif;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.5); }
+  .btn-outline {
+    background: transparent;
+    color: var(--white); padding: 0.9rem 2.2rem;
+    border-radius: 50px; font-weight: 600; font-size: 1rem;
+    text-decoration: none; border: 2px solid rgba(255,255,255,0.5);
+    transition: all 0.2s; cursor: pointer;
+    font-family: 'Tajawal', sans-serif;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.1); }
+  .hero-stats {
+    display: flex; gap: 3rem; justify-content: center;
+    margin-top: 3.5rem; flex-wrap: wrap;
+  }
+  .stat { text-align: center; }
+  .stat-num {
+    font-size: 2.2rem; font-weight: 900; color: var(--gold-light);
+    display: block; line-height: 1;
+  }
+  .stat-label { font-size: 0.85rem; color: rgba(255,255,255,0.7); margin-top: 0.3rem; }
+  .scroll-indicator {
+    position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+    animation: bounce 2s infinite;
+  }
+  .scroll-indicator span {
+    display: block; width: 24px; height: 24px;
+    border-right: 2px solid rgba(255,255,255,0.5);
+    border-bottom: 2px solid rgba(255,255,255,0.5);
+    transform: rotate(45deg);
+  }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 5rem 2rem; }
+  .section-tag {
+    display: inline-block;
+    background: var(--green-mist); color: var(--green-mid);
+    padding: 0.3rem 1rem; border-radius: 20px;
+    font-size: 0.85rem; font-weight: 600; margin-bottom: 0.8rem;
+  }
+  .section-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: 800; color: var(--green-dark);
+    line-height: 1.3; margin-bottom: 1rem;
+  }
+  .section-subtitle {
+    font-size: 1rem; color: var(--text-light);
+    max-width: 600px; margin-bottom: 3rem;
+  }
+  .text-center { text-align: center; }
+  .mx-auto { margin-inline: auto; }
+  .container { max-width: 1200px; margin: 0 auto; }
+
+  /* ===== ABOUT ===== */
+  #about { background: var(--white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+  }
+  .about-img {
+    position: relative; border-radius: 20px; overflow: hidden;
+  }
+  .about-img-placeholder {
+    width: 100%; aspect-ratio: 4/3;
+    background: linear-gradient(135deg, var(--green-mist), var(--green-pale));
+    border-radius: 20px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 1rem;
+    border: 2px dashed var(--green-pale);
+    color: var(--green-mid); font-size: 0.9rem; text-align: center;
+    padding: 2rem; cursor: pointer; transition: 0.3s;
+    position: relative; overflow: hidden;
+  }
+  .about-img-placeholder:hover { background: var(--green-pale); }
+  .about-img-placeholder input[type="file"] {
+    position: absolute; inset: 0; opacity: 0; cursor: pointer;
+  }
+  .about-img-placeholder .upload-icon { font-size: 3rem; }
+  .about-features { display: flex; flex-direction: column; gap: 1.2rem; margin-top: 2rem; }
+  .feature-item {
+    display: flex; gap: 1rem; align-items: flex-start;
+    padding: 1rem; background: var(--green-mist);
+    border-radius: 12px; transition: 0.2s;
+  }
+  .feature-item:hover { background: var(--green-pale); transform: translateX(-4px); }
+  .feature-icon {
+    width: 40px; height: 40px; min-width: 40px;
+    background: var(--green-mid); border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+  }
+  .feature-text h4 { font-size: 0.95rem; font-weight: 700; color: var(--green-dark); }
+  .feature-text p { font-size: 0.85rem; color: var(--text-light); }
+
+  /* ===== SERVICES ===== */
+  #services { background: var(--cream); }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: var(--white); border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 20px var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+  }
+  .service-card:hover { transform: translateY(-8px); box-shadow: 0 12px 40px var(--shadow-lg); }
+  .service-img {
+    height: 180px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    cursor: pointer;
+  }
+  .service-img.dry { background: linear-gradient(135deg, #2d6a4f, #52b788); }
+  .service-img.wet { background: linear-gradient(135deg, #1a4731, #2d6a4f); }
+  .service-img.fassd { background: linear-gradient(135deg, #40916c, #74c69d); }
+  .service-img.moxa { background: linear-gradient(135deg, #1b4332, #40916c); }
+  .service-img.chiro { background: linear-gradient(135deg, #1a4731, #40916c); }
+  /* Logo SVG */
+  .logo-svg { width: 42px; height: 42px; }
+  .whatsapp-svg { width: 32px; height: 32px; fill: white; }
+  .service-img-icon { font-size: 3.5rem; opacity: 0.9; }
+  .service-img-upload {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: rgba(0,0,0,0.4); color: white;
+    font-size: 0.75rem; padding: 0.4rem; text-align: center;
+    opacity: 0; transition: 0.2s;
+  }
+  .service-card:hover .service-img-upload { opacity: 1; }
+  .service-img input[type="file"] {
+    position: absolute; inset: 0; opacity: 0; cursor: pointer;
+  }
+  .service-badge {
+    position: absolute; top: 1rem; right: 1rem;
+    background: rgba(255,255,255,0.2); color: white;
+    padding: 0.2rem 0.7rem; border-radius: 20px; font-size: 0.75rem;
+    backdrop-filter: blur(4px);
+  }
+  .service-body { padding: 1.5rem; }
+  .service-body h3 { font-size: 1.15rem; font-weight: 700; color: var(--green-dark); margin-bottom: 0.5rem; }
+  .service-body p { font-size: 0.88rem; color: var(--text-light); line-height: 1.6; }
+  .service-price {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-top: 1.2rem; padding-top: 1rem;
+    border-top: 1px solid var(--green-mist);
+  }
+  .price-tag { font-size: 1rem; font-weight: 700; color: var(--green-mid); }
+  .book-btn {
+    background: var(--green-mid); color: white;
+    padding: 0.4rem 1rem; border-radius: 20px;
+    font-size: 0.8rem; border: none; cursor: pointer;
+    transition: 0.2s; font-family: 'Tajawal', sans-serif;
+  }
+  .book-btn:hover { background: var(--green-dark); }
+
+  /* ===== BOOKING ===== */
+  #booking { background: var(--green-dark); }
+  #booking .section-title { color: var(--white); }
+  #booking .section-subtitle { color: rgba(255,255,255,0.7); }
+  #booking .section-tag { background: rgba(201,168,76,0.2); color: var(--gold-light); }
+  .booking-notice {
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(201,168,76,0.4);
+    border-radius: 12px; padding: 1rem 1.5rem;
+    color: var(--gold-light); font-size: 0.9rem; margin-bottom: 2rem;
+    display: flex; gap: 0.7rem; align-items: center;
+  }
+  .booking-form {
+    background: rgba(255,255,255,0.05); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 24px; padding: 2.5rem;
+    max-width: 700px; margin: 0 auto;
+  }
+  .gender-tabs {
+    display: flex; gap: 1rem; margin-bottom: 2rem;
+  }
+  .gender-tab {
+    flex: 1; padding: 1rem;
+    background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.15);
+    border-radius: 14px; color: rgba(255,255,255,0.7);
+    cursor: pointer; text-align: center; transition: 0.3s;
+    font-family: 'Tajawal', sans-serif; font-size: 0.95rem;
+  }
+  .gender-tab.active {
+    background: rgba(82,183,136,0.2); border-color: var(--green-light);
+    color: var(--green-light); font-weight: 700;
+  }
+  .gender-tab .tab-icon { font-size: 1.8rem; display: block; margin-bottom: 0.3rem; }
+  .women-note {
+    background: rgba(82,183,136,0.1); border: 1px solid rgba(82,183,136,0.3);
+    border-radius: 10px; padding: 0.8rem 1rem;
+    color: var(--green-pale); font-size: 0.85rem;
+    margin-bottom: 1.5rem; display: none; align-items: center; gap: 0.5rem;
+  }
+  .women-note.visible { display: flex; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+  .form-group label { font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+  .form-group input, .form-group select, .form-group textarea {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px; padding: 0.8rem 1rem;
+    color: var(--white); font-size: 0.9rem;
+    font-family: 'Tajawal', sans-serif;
+    transition: border-color 0.2s;
+    outline: none; width: 100%;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--green-light);
+  }
+  .form-group select option { background: var(--green-dark); color: white; }
+  .form-submit {
+    width: 100%; margin-top: 1.5rem;
+    padding: 1rem; border-radius: 50px;
+    background: linear-gradient(135deg, var(--gold), #b8952a);
+    color: var(--green-dark); font-weight: 800; font-size: 1rem;
+    border: none; cursor: pointer; font-family: 'Tajawal', sans-serif;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.4); }
+
+  /* ===== TESTIMONIALS ===== */
+  #testimonials { background: var(--white); }
+  .testimonials-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .testimonial-card {
+    background: var(--cream); border-radius: 20px;
+    padding: 1.8rem; position: relative;
+    box-shadow: 0 4px 15px var(--shadow);
+    transition: 0.3s;
+  }
+  .testimonial-card:hover { transform: translateY(-4px); box-shadow: 0 8px 25px var(--shadow-lg); }
+  .testimonial-card::before {
+    content: '❝'; position: absolute; top: 1rem; left: 1.5rem;
+    font-size: 3rem; color: var(--green-pale); line-height: 1;
+  }
+  .stars { color: var(--gold); font-size: 1.1rem; margin-bottom: 1rem; }
+  .testimonial-text { font-size: 0.95rem; color: var(--text-mid); line-height: 1.7; margin-bottom: 1.2rem; }
+  .testimonial-author { display: flex; align-items: center; gap: 0.8rem; }
+  .author-avatar {
+    width: 45px; height: 45px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--green-mid), var(--green-light));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; font-weight: 700; color: white;
+  }
+  .author-info .name { font-weight: 700; font-size: 0.9rem; color: var(--green-dark); }
+  .author-info .location { font-size: 0.8rem; color: var(--text-light); }
+
+  /* ===== FAQ ===== */
+  #faq { background: var(--green-mist); }
+  .faq-list { max-width: 750px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+  .faq-item {
+    background: var(--white); border-radius: 14px;
+    overflow: hidden; box-shadow: 0 2px 10px var(--shadow);
+  }
+  .faq-question {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 1.5rem; cursor: pointer;
+    font-weight: 600; color: var(--green-dark); font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  .faq-question:hover { background: var(--green-mist); }
+  .faq-toggle {
+    width: 28px; height: 28px; min-width: 28px;
+    background: var(--green-mist); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; color: var(--green-mid);
+    transition: transform 0.3s, background 0.2s;
+  }
+  .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--green-mid); color: white; }
+  .faq-answer {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s;
+    padding: 0 1.5rem;
+    font-size: 0.9rem; color: var(--text-mid); line-height: 1.7;
+  }
+  .faq-item.open .faq-answer { max-height: 300px; padding: 0 1.5rem 1.2rem; }
+
+  /* ===== BLOG ===== */
+  #blog { background: var(--cream); }
+  .blog-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .blog-card {
+    background: var(--white); border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 15px var(--shadow);
+    transition: 0.3s;
+  }
+  .blog-card:hover { transform: translateY(-6px); box-shadow: 0 10px 30px var(--shadow-lg); }
+  .blog-img {
+    height: 160px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden; cursor: pointer;
+  }
+  .blog-img.b1 { background: linear-gradient(135deg, #1a4731, #52b788); }
+  .blog-img.b2 { background: linear-gradient(135deg, #2d6a4f, #74c69d); }
+  .blog-img.b3 { background: linear-gradient(135deg, #40916c, #95d5b2); }
+  .blog-img-icon { font-size: 3rem; }
+  .blog-img input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+  .blog-body { padding: 1.5rem; }
+  .blog-cat {
+    font-size: 0.75rem; font-weight: 700; color: var(--green-mid);
+    text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;
+  }
+  .blog-body h3 { font-size: 1rem; font-weight: 700; color: var(--green-dark); margin-bottom: 0.5rem; line-height: 1.4; }
+  .blog-body p { font-size: 0.85rem; color: var(--text-light); line-height: 1.6; }
+  .blog-meta {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 1rem; font-size: 0.8rem; color: var(--text-light);
+  }
+  .read-more { color: var(--green-mid); text-decoration: none; font-weight: 600; }
+
+  /* ===== CONTACT ===== */
+  #contact { background: var(--white); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-card {
+    display: flex; gap: 1rem; align-items: flex-start;
+    padding: 1.2rem; background: var(--green-mist);
+    border-radius: 14px;
+  }
+  .contact-icon {
+    width: 44px; height: 44px; min-width: 44px;
+    background: var(--green-mid); border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+  }
+  .contact-card h4 { font-size: 0.85rem; font-weight: 700; color: var(--green-dark); margin-bottom: 0.2rem; }
+  .contact-card p { font-size: 0.85rem; color: var(--text-mid); }
+  .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+  .contact-form input, .contact-form textarea {
+    background: var(--cream); border: 1.5px solid var(--green-pale);
+    border-radius: 12px; padding: 0.9rem 1.1rem;
+    font-size: 0.9rem; font-family: 'Tajawal', sans-serif;
+    color: var(--text-dark); transition: border-color 0.2s;
+    outline: none; width: 100%;
+  }
+  .contact-form input:focus, .contact-form textarea:focus { border-color: var(--green-mid); }
+  .contact-form textarea { min-height: 120px; resize: vertical; }
+  .contact-submit {
+    background: var(--green-mid); color: white;
+    padding: 1rem; border-radius: 50px;
+    font-weight: 700; font-size: 1rem;
+    border: none; cursor: pointer; font-family: 'Tajawal', sans-serif;
+    transition: 0.2s;
+  }
+  .contact-submit:hover { background: var(--green-dark); transform: translateY(-2px); }
+  .map-placeholder {
+    width: 100%; height: 250px; background: var(--green-mist);
+    border-radius: 14px; display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 0.5rem; color: var(--green-mid);
+    font-size: 0.9rem; margin-top: 1rem;
+    border: 2px dashed var(--green-pale);
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--green-dark);
+    color: rgba(255,255,255,0.8);
+    padding: 3rem 2rem 1.5rem;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 2.5rem; max-width: 1200px; margin: 0 auto;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .footer-brand p { font-size: 0.9rem; opacity: 0.7; margin-top: 1rem; line-height: 1.7; }
+  .footer-col h4 { font-weight: 700; color: var(--gold-light); margin-bottom: 1rem; font-size: 0.95rem; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .footer-col ul li a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.88rem; transition: color 0.2s; }
+  .footer-col ul li a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    max-width: 1200px; margin: 1.5rem auto 0;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.82rem; opacity: 0.6; flex-wrap: wrap; gap: 0.5rem;
+  }
+  .social-links { display: flex; gap: 0.8rem; margin-top: 1.2rem; }
+  .social-link {
+    width: 36px; height: 36px; background: rgba(255,255,255,0.1);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; transition: background 0.2s; text-decoration: none;
+  }
+  .social-link:hover { background: var(--gold); }
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .whatsapp-float {
+    position: fixed; bottom: 2rem; left: 2rem; z-index: 999;
+    width: 58px; height: 58px; border-radius: 50%;
+    background: #25d366;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
+    animation: pulse-green 2s infinite;
+  }
+  .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 8px 30px rgba(37,211,102,0.5); }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+  @keyframes pulse-green {
+    0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 4px 35px rgba(37,211,102,0.7); }
+  }
+  .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* ===== SUCCESS MESSAGE ===== */
+  .success-msg {
+    display: none; background: var(--green-mist);
+    border: 1px solid var(--green-light); border-radius: 10px;
+    padding: 1rem; text-align: center; color: var(--green-dark);
+    font-weight: 600; margin-top: 1rem;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    .about-grid, .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 650px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-stats { gap: 2rem; }
+    .gender-tabs { flex-direction: column; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2rem; }
+    section { padding: 3.5rem 1.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="#">
+    <svg class="logo-svg" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#c9a84c"/>
+          <stop offset="100%" style="stop-color:#f0d080"/>
+        </linearGradient>
+      </defs>
+      <circle cx="21" cy="21" r="20" fill="url(#logoGrad)"/>
+      <!-- Cupping cup shape -->
+      <ellipse cx="21" cy="14" rx="9" ry="4" fill="#1a4731" opacity="0.9"/>
+      <path d="M12 14 Q10 22 13 27 Q17 32 21 32 Q25 32 29 27 Q32 22 30 14 Z" fill="#1a4731" opacity="0.9"/>
+      <ellipse cx="21" cy="32" rx="5" ry="2" fill="#1a4731" opacity="0.7"/>
+      <!-- highlight -->
+      <ellipse cx="17" cy="19" rx="2" ry="4" fill="white" opacity="0.25" transform="rotate(-15,17,19)"/>
+    </svg>
+    <div class="brand-text">
+      <span class="title">دار الشفاء</span>
+      <span class="sub">للحجامة الإسلامية</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">من نحن</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#testimonials">التقييمات</a></li>
+    <li><a href="#blog">المدونة</a></li>
+    <li><a href="#faq">الأسئلة</a></li>
+    <li><a href="#contact">تواصل</a></li>
+    <li><a href="#booking" class="nav-cta">احجز الآن ✦</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMenu()">من نحن</a>
+  <a href="#services" onclick="toggleMenu()">الخدمات</a>
+  <a href="#booking" onclick="toggleMenu()">احجز موعد</a>
+  <a href="#testimonials" onclick="toggleMenu()">التقييمات</a>
+  <a href="#faq" onclick="toggleMenu()">الأسئلة الشائعة</a>
+  <a href="#contact" onclick="toggleMenu()">تواصل معنا</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🌿 طب نبوي أصيل — منذ 10 أعوام</div>
+    <h1>اكتشف <span>شفاءك الحقيقي</span><br>بالحجامة الإسلامية</h1>
+    <div class="hero-hadith">
+      «إنَّ أمثلَ ما تداويتُم به الحجامةُ والفَصدُ»
+    </div>
+    <p class="hero-hadith-ref">صحيح البخاري ومسلم</p>
+    <p class="hero-subtitle">علاج طبيعي آمن على الطريقة النبوية — يجمع بين الحكمة الإسلامية والمعرفة الطبية الحديثة</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary">🗓️ احجز موعدك الآن</a>
+      <a href="#services" class="btn-outline">🌿 اكتشف خدماتنا</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">+2500</span>
+        <div class="stat-label">عميل راضٍ</div>
+      </div>
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <div class="stat-label">سنة خبرة</div>
+      </div>
+      <div class="stat">
+        <span class="stat-num">5</span>
+        <div class="stat-label">خدمات متخصصة</div>
+      </div>
+      <div class="stat">
+        <span class="stat-num">98%</span>
+        <div class="stat-label">نسبة الرضا</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span></span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img">
+        <div class="about-img-placeholder" id="aboutImgContainer">
+          <input type="file" accept="image/*" onchange="previewImage(this, 'aboutImgContainer')">
+          <div class="upload-icon">🌿</div>
+          <strong>أضف صورة المركز</strong>
+          <span>اضغط لرفع صورة مخصصة</span>
+        </div>
+      </div>
+      <div>
+        <span class="section-tag">✦ من نحن</span>
+        <h2 class="section-title">التزامنا بصحتك<br>وراحتك النفسية</h2>
+        <p style="color:var(--text-light); margin-bottom:1.5rem; font-size:0.95rem;">
+          دار الشفاء مؤسسة متخصصة في الحجامة الإسلامية، تأسست منذ أكثر من 10 أعوام بهدف تقديم العلاج الطبيعي على الطريقة النبوية. نجمع بين الأصالة والمهنية في بيئة آمنة وهادئة.
+        </p>
+        <p style="color:var(--text-light); margin-bottom:1.5rem; font-size:0.95rem;">
+          فريقنا من المختصين المدربين يضمن لك جلسة آمنة ونظيفة وفق أعلى المعايير الصحية. ونحرص على أن تكون كل جلسة تجربة شفاء حقيقية للجسد والروح.
+        </p>
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon">🧪</div>
+            <div class="feature-text">
+              <h4>أدوات معقمة ومعتمدة</h4>
+              <p>نستخدم مواد طبية معقمة للاستعمال لمرة واحدة فقط لضمان سلامتكم التامة</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">👩‍⚕️</div>
+            <div class="feature-text">
+              <h4>معالِجة متخصصة للنساء</h4>
+              <p>جميع جلسات النساء تُجرى على يد معالِجة متخصصة لضمان الخصوصية والراحة</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📖</div>
+            <div class="feature-text">
+              <h4>وفق السنة النبوية الشريفة</h4>
+              <p>تطبيق الحجامة حسب ما جاء في السنة النبوية وتوقيتات موصى بها شرعاً</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">✦ خدماتنا</span>
+      <h2 class="section-title">علاجات طبيعية متكاملة</h2>
+      <p class="section-subtitle mx-auto">نقدم مجموعة متنوعة من العلاجات الطبيعية على الطريقة الإسلامية لضمان شفاء شامل للجسم والروح</p>
+    </div>
+    <div class="services-grid">
+      <!-- Cupping (Dry + Wet merged) -->
+      <div class="service-card fade-in">
+        <div class="service-img dry" id="img-dry" style="position:relative;">
+          <div class="service-img-icon">🫙</div>
+          <div class="service-img-upload">📷 أضف صورة</div>
+          <input type="file" accept="image/*" onchange="previewServiceImg(this, 'img-dry')">
+          <span class="service-badge">الأكثر طلباً</span>
+        </div>
+        <div class="service-body">
+          <h3>🫙 الحجامة (جافة & رطبة)</h3>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.7rem;">
+            <span style="background:var(--green-mist); color:var(--green-dark); padding:0.2rem 0.7rem; border-radius:20px; font-size:0.78rem; font-weight:600;">جافة</span>
+            <span style="background:#fff3cd; color:#856404; padding:0.2rem 0.7rem; border-radius:20px; font-size:0.78rem; font-weight:600;">رطبة</span>
+            <span style="background:#d4edda; color:#155724; padding:0.2rem 0.7rem; border-radius:20px; font-size:0.78rem; font-weight:600;">🌿 + موكسا لعلاج السياتيك</span>
+          </div>
+          <p>الجافة والرطبة معاً في جلسة واحدة بـ 200 درهم فقط — الجافة تنشّط الدورة الدموية وتريح العضلات، والرطبة تُخرج الدم الفاسد وتُطهر الجسم. ولمرضى السياتيك تُضاف الموكسا مجاناً ضمن نفس الجلسة لتعزيز العلاج والتخلص من ألم العصب الوركي.</p>
+          <div class="service-price" style="flex-direction:column; align-items:flex-start; gap:0.4rem;">
+            <div style="display:flex; justify-content:space-between; width:100%;">
+              <span style="font-size:0.85rem; color:var(--text-light);">جافة + رطبة معاً</span>
+              <span class="price-tag" style="font-size:0.95rem;">200 درهم</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; width:100%; padding-top:0.3rem; border-top:1px dashed var(--green-mist); background:#f0faf4; border-radius:8px; padding:0.5rem 0.4rem; margin-top:0.2rem;">
+              <span style="font-size:0.82rem; color:#155724;">🌿 الموكسا لأصحاب السياتيك</span>
+              <span style="font-size:0.9rem; font-weight:800; color:#155724;">مجاناً</span>
+            </div>
+            <button class="book-btn" onclick="scrollToBooking()" style="width:100%; margin-top:0.5rem; text-align:center;">احجز الآن</button>
+          </div>
+        </div>
+      </div>
+      <!-- Chiropractic -->
+      <div class="service-card fade-in">
+        <div class="service-img chiro" id="img-chiro">
+          <div class="service-img-icon">🦴</div>
+          <div class="service-img-upload">📷 أضف صورة</div>
+          <input type="file" accept="image/*" onchange="previewServiceImg(this, 'img-chiro')">
+        </div>
+        <div class="service-body">
+          <h3>🦴 الكايروبراكتيك</h3>
+          <p>علاج يدوي متخصص لتقويم العمود الفقري والمفاصل، يُخفف آلام الظهر والرقبة ويُعيد التوازن الطبيعي للجسم.</p>
+          <div class="service-price">
+            <span class="price-tag">200 درهم</span>
+            <button class="book-btn" onclick="scrollToBooking()">احجز الآن</button>
+          </div>
+        </div>
+      </div>
+      <!-- Fire Towel -->
+      <div class="service-card fade-in">
+        <div class="service-img fire" id="img-fire">
+          <div class="service-img-icon">🔥</div>
+          <div class="service-img-upload">📷 أضف صورة</div>
+          <input type="file" accept="image/*" onchange="previewServiceImg(this, 'img-fire')">
+        </div>
+        <div class="service-body">
+          <h3>🔥 الفوطة النارية</h3>
+          <p>تقنية تجمع الحرارة والشفط العميق للعضلات، تفعّل الدورة الدموية وتعالج التقلصات والتيبس العضلي بفاعلية عالية.</p>
+          <div class="service-price">
+            <span class="price-tag">200 درهم</span>
+            <button class="book-btn" onclick="scrollToBooking()">احجز الآن</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">✦ حجز المواعيد</span>
+      <h2 class="section-title">احجز موعدك الآن</h2>
+      <p class="section-subtitle mx-auto" style="color:rgba(255,255,255,0.65)">اختر الوقت المناسب لك وسنتواصل معك لتأكيد الحجز في أقرب وقت ممكن</p>
+    </div>
+    <div class="booking-form">
+      <div class="booking-notice">
+        🌸 <strong>ملاحظة خاصة:</strong> جميع جلسات السيدات تُجرى على يد معالِجة متخصصة مؤهلة لضمان الخصوصية الكاملة.
+      </div>
+      <div class="gender-tabs">
+        <div class="gender-tab active" onclick="setGender(this, 'men')">
+          <span class="tab-icon">👨</span>
+          مواعيد الرجال
+        </div>
+        <div class="gender-tab" onclick="setGender(this, 'women')">
+          <span class="tab-icon">👩</span>
+          مواعيد النساء
+        </div>
+      </div>
+      <div class="women-note" id="womenNote">
+        🌸 جلسات النساء تُجرى على يد الأم المتخصصة — خصوصية تامة ومريحة
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>الاسم الكامل *</label>
+          <input type="text" id="bookName" placeholder="أدخل اسمك الكامل" required>
+        </div>
+        <div class="form-group">
+          <label>رقم الهاتف *</label>
+          <input type="tel" id="bookPhone" placeholder="0612345678" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>نوع الخدمة</label>
+          <select id="bookService">
+            <option value="">-- اختر الخدمة --</option>
+            <option>الحجامة الجافة</option>
+            <option>الحجامة الرطبة</option>
+            <option>الموكسا</option>
+            <option>الكايروبراكتيك</option>
+            <option>الفوطة النارية</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>التاريخ المفضل</label>
+          <input type="date" id="bookDate">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>الوقت المفضل</label>
+          <select id="bookTime">
+            <option>09:00 صباحاً</option>
+            <option>10:00 صباحاً</option>
+            <option>11:00 صباحاً</option>
+            <option>12:00 ظهراً</option>
+            <option>01:00 مساءً</option>
+            <option>02:00 مساءً</option>
+            <option>03:00 مساءً</option>
+            <option>04:00 مساءً</option>
+            <option>05:00 مساءً</option>
+            <option>06:00 مساءً</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>ملاحظات (اختياري)</label>
+          <input type="text" id="bookNotes" placeholder="أي معلومات إضافية...">
+        </div>
+      </div>
+      <button class="form-submit" onclick="submitBooking()">🗓️ تأكيد الحجز</button>
+      <div class="success-msg" id="bookingSuccess">
+        ✅ تم استلام طلب حجزك بنجاح! سنتواصل معك خلال 24 ساعة لتأكيد الموعد.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">✦ آراء عملائنا</span>
+      <h2 class="section-title">ماذا يقول عملاؤنا؟</h2>
+      <p class="section-subtitle mx-auto">آلاف المرضى وثقوا بنا — إليك بعض تجاربهم الحقيقية</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">تجربة رائعة جداً! الحجامة الرطبة أعادت لي حيويتي وتخلصت من آلام الظهر المزمنة التي عانيت منها سنوات. الفريق محترف وبيئة نظيفة للغاية.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">أ</div>
+          <div class="author-info">
+            <div class="name">أحمد المنصوري</div>
+            <div class="location">📍 مكناس</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">أنا سعيدة جداً بالتعامل مع المركز. المعالجة محترفة وأشعرت بالأمان والراحة التامة. نتائج ممتازة من أول جلسة. أنصح كل سيدة بالتجربة.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">ف</div>
+          <div class="author-info">
+            <div class="name">فاطمة الزهراء</div>
+            <div class="location">📍 فاس</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">جربت الحجامة الجافة والفوط النارية، وكلاهما أعطى نتائج مذهلة. تخلصت من التوتر العضلي وأصبحت أنام بشكل أفضل. شكراً مركز الشفاء!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">م</div>
+          <div class="author-info">
+            <div class="name">محمد الإدريسي</div>
+            <div class="location">📍 الرباط</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">✦ أسئلة شائعة</span>
+      <h2 class="section-title">إجابات على أكثر الأسئلة</h2>
+      <p class="section-subtitle mx-auto">نجيب على جميع تساؤلاتكم بشفافية ووضوح تام</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          هل الحجامة مؤلمة؟
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">الحجامة الجافة غير مؤلمة تماماً، وتشعر فقط بضغط خفيف. أما الحجامة الرطبة فتُجرى بعد تخدير موضعي للمنطقة، وقد يشعر المريض بأحاسيس بسيطة جداً. معظم عملائنا يصفون الجلسة بأنها مريحة ومريحة.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          كم مدة الجلسة الواحدة؟
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">تتراوح مدة الجلسة بين 30 و60 دقيقة حسب نوع العلاج والحالة الصحية. الحجامة الجافة تستغرق عادةً 30-40 دقيقة، بينما قد تمتد الحجامة الرطبة إلى 60 دقيقة. سنخبرك بالمدة المتوقعة عند الحجز.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          متى تظهر النتائج؟
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">كثير من العملاء يلاحظون تحسناً ملموساً بعد الجلسة الأولى. للحالات المزمنة، يُنصح بـ 3-5 جلسات على مدى شهر للحصول على أفضل النتائج. سيضع لك المختص خطة علاجية مناسبة لحالتك.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          ما هي موانع الحجامة؟
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">الحجامة غير مناسبة للحوامل، ومرضى هشاشة العظام الشديدة، ومن يتناولون مضادات التخثر. كذلك في مناطق الجروح والالتهابات الجلدية. سيتم إجراء استشارة طبية قبل كل جلسة لضمان سلامتك.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          هل تستخدمون أدوات معقمة؟
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer">نعم بالتأكيد! نستخدم مشارط طبية معقمة وكؤوساً للاستعمال مرة واحدة فقط. سلامتكم أولويتنا القصوى وكل ما نستخدمه مطابق لأعلى المعايير الصحية المعتمدة.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">✦ المدونة الصحية</span>
+      <h2 class="section-title">معلومات وفوائد طبية</h2>
+      <p class="section-subtitle mx-auto">مقالات موثوقة عن الطب النبوي والحجامة وأسرار الصحة</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card fade-in">
+        <div class="blog-img b1" id="blog-img-1">
+          <div class="blog-img-icon">📖</div>
+          <input type="file" accept="image/*" onchange="previewServiceImg(this, 'blog-img-1')">
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">📖 الطب النبوي</div>
+          <h3>فضل الحجامة في السنة النبوية الشريفة</h3>
+          <p>استعراض شامل للأحاديث النبوية التي تذكر الحجامة وفوائدها الروحية والجسدية...</p>
+          <div class="blog-meta">
+            <span>📅 رمضان 1446</span>
+            <a href="#" class="read-more" onclick="openArticle(0); return false;">اقرأ المزيد ←</a>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card fade-in">
+        <div class="blog-img b2" id="blog-img-2">
+          <div class="blog-img-icon">🔬</div>
+          <input type="file" accept="image/*" onchange="previewServiceImg(this, 'blog-img-2')">
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">🔬 علوم صحية</div>
+          <h3>ما تقوله الدراسات العلمية الحديثة عن الحجامة</h3>
+          <p>أبحاث علمية محكّمة تثبت فاعلية الحجامة في علاج أمراض مزمنة متعددة...</p>
+          <div class="blog-meta">
+            <span>📅 شعبان 1446</span>
+            <a href="#" class="read-more" onclick="openArticle(1); return false;">اقرأ المزيد ←</a>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card fade-in">
+        <div class="blog-img b3" id="blog-img-3">
+          <div class="blog-img-icon">💡</div>
+          <input type="file" accept="image/*" onchange="previewServiceImg(this, 'blog-img-3')">
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">💡 نصائح صحية</div>
+          <h3>كيف تستعد لجلسة الحجامة وما يجب فعله بعدها</h3>
+          <p>دليلك الكامل للاستفادة القصوى من جلسة الحجامة قبلها وأثناءها وبعدها...</p>
+          <div class="blog-meta">
+            <span>📅 رجب 1446</span>
+            <a href="#" class="read-more" onclick="openArticle(2); return false;">اقرأ المزيد ←</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">✦ تواصل معنا</span>
+      <h2 class="section-title">نحن هنا لخدمتكم</h2>
+      <p class="section-subtitle mx-auto">لا تترددوا في التواصل معنا لأي استفسار أو حجز</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>العنوان</h4>
+            <p>مكناس — المغرب<br>شارع خالد بن الوليد، مكناس</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>الهاتف / واتساب</h4>
+            <p>0767169480<br>متاح من 9 صباحاً حتى 6 مساءً</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>أوقات العمل</h4>
+            <p>السبت – الخميس<br>9:00 صباحاً – 6:00 مساءً</p>
+          </div>
+        </div>
+        <!-- Google Maps Button -->
+        <a href="https://maps.app.goo.gl/AisghqskLzA5v7pN8" target="_blank" style="text-decoration:none; display:block; margin-top:0.5rem;">
+          <div style="background:linear-gradient(135deg,#1a4731,#2d6a4f); border-radius:14px; padding:1.1rem 1.3rem; display:flex; align-items:center; gap:1rem; transition:transform 0.2s, box-shadow 0.2s; box-shadow:0 4px 15px var(--shadow);" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 8px 25px var(--shadow-lg)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 15px var(--shadow)'">
+            <div style="width:44px;height:44px;min-width:44px;background:rgba(255,255,255,0.12);border-radius:50%;display:flex;align-items:center;justify-content:center;">
+              <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ea4335" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5" fill="white"/>
+              </svg>
+            </div>
+            <div>
+              <div style="color:white; font-weight:700; font-size:0.92rem;">📍 موقعنا على خرائط Google</div>
+              <div style="color:rgba(255,255,255,0.65); font-size:0.78rem; margin-top:0.2rem;">شارع خالد بن الوليد، مكناس — اضغط للتوجيه</div>
+            </div>
+            <div style="margin-right:auto; color:var(--gold-light); font-size:1.1rem;">←</div>
+          </div>
+        </a>
+      </div>
+      <div>
+        <h3 style="color:var(--green-dark); font-size:1.3rem; margin-bottom:1.5rem;">تواصل معنا مباشرة</h3>
+        <!-- WhatsApp CTA Card -->
+        <a href="https://wa.me/212767169480" target="_blank" style="text-decoration:none;">
+          <div style="background:linear-gradient(135deg,#1fac52,#25d366); border-radius:20px; padding:2rem; display:flex; align-items:center; gap:1.5rem; margin-bottom:1.5rem; box-shadow:0 8px 30px rgba(37,211,102,0.3); transition:transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
+            <div style="background:rgba(255,255,255,0.2); border-radius:50%; width:64px; height:64px; min-width:64px; display:flex; align-items:center; justify-content:center;">
+              <svg viewBox="0 0 32 32" width="38" height="38" xmlns="http://www.w3.org/2000/svg">
+                <path fill="white" d="M16 0C7.163 0 0 7.163 0 16c0 2.822.736 5.472 2.023 7.775L0 32l8.436-2.007A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.748-1.833l-.483-.287-4.999 1.189 1.269-4.865-.316-.5A13.253 13.253 0 012.667 16C2.667 8.637 8.637 2.667 16 2.667S29.333 8.637 29.333 16 23.363 29.333 16 29.333zm7.27-9.946c-.399-.2-2.36-1.164-2.727-1.296-.366-.133-.633-.2-.9.2-.266.399-1.031 1.296-1.265 1.562-.233.267-.466.3-.865.1-.4-.2-1.687-.622-3.214-1.982-1.188-1.059-1.99-2.367-2.223-2.766-.233-.4-.025-.616.175-.815.18-.179.4-.466.6-.7.2-.233.267-.4.4-.666.133-.267.067-.5-.033-.7-.1-.2-.9-2.167-1.233-2.967-.325-.78-.655-.674-.9-.686l-.766-.013c-.267 0-.7.1-1.066.5-.367.4-1.4 1.367-1.4 3.333s1.433 3.867 1.633 4.133c.2.267 2.82 4.306 6.833 6.034.955.412 1.7.659 2.282.843.959.305 1.832.262 2.522.159.769-.115 2.36-.965 2.693-1.897.333-.933.333-1.733.233-1.9-.1-.166-.366-.266-.766-.466z"/>
+              </svg>
+            </div>
+            <div>
+              <div style="color:white; font-weight:800; font-size:1.1rem; margin-bottom:0.3rem;">راسلنا على واتساب</div>
+              <div style="color:rgba(255,255,255,0.85); font-size:0.9rem;">0767169480 — رد فوري خلال دقائق</div>
+            </div>
+          </div>
+        </a>
+        <!-- Logo + Info Card -->
+        <div style="background:var(--green-mist); border-radius:20px; padding:2rem; text-align:center;">
+          <svg viewBox="0 0 120 120" width="90" height="90" xmlns="http://www.w3.org/2000/svg" style="margin:0 auto 1rem; display:block;">
+            <defs>
+              <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#1a4731"/>
+                <stop offset="100%" style="stop-color:#52b788"/>
+              </linearGradient>
+              <linearGradient id="goldGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#c9a84c"/>
+                <stop offset="100%" style="stop-color:#f0d080"/>
+              </linearGradient>
+            </defs>
+            <!-- Circle bg -->
+            <circle cx="60" cy="60" r="58" fill="url(#cupGrad)"/>
+            <!-- Cupping cup body -->
+            <ellipse cx="60" cy="38" rx="26" ry="10" fill="url(#goldGrad2)"/>
+            <path d="M34 38 Q30 60 36 74 Q44 90 60 90 Q76 90 84 74 Q90 60 86 38 Z" fill="url(#goldGrad2)"/>
+            <!-- Cup rim highlight -->
+            <ellipse cx="60" cy="38" rx="26" ry="10" fill="none" stroke="white" stroke-width="1.5" opacity="0.4"/>
+            <!-- Cup highlight reflection -->
+            <ellipse cx="48" cy="58" rx="6" ry="12" fill="white" opacity="0.15" transform="rotate(-15,48,58)"/>
+            <!-- Base -->
+            <ellipse cx="60" cy="90" rx="14" ry="5" fill="#1a4731" opacity="0.5"/>
+            <!-- Small droplets -->
+            <circle cx="55" cy="102" r="3" fill="url(#goldGrad2)" opacity="0.7"/>
+            <circle cx="62" cy="105" r="2" fill="url(#goldGrad2)" opacity="0.5"/>
+            <circle cx="68" cy="101" r="2.5" fill="url(#goldGrad2)" opacity="0.6"/>
+          </svg>
+          <div style="font-weight:800; font-size:1.2rem; color:var(--green-dark); margin-bottom:0.3rem;">دار الشفاء</div>
+          <div style="font-size:0.85rem; color:var(--green-mid); margin-bottom:1rem;">للحجامة الإسلامية — 10 سنوات من الثقة</div>
+          <div style="display:flex; justify-content:center; gap:0.8rem;">
+            <a href="https://wa.me/212767169480" target="_blank" style="background:var(--green-mid); color:white; padding:0.5rem 1.2rem; border-radius:25px; font-size:0.85rem; font-weight:700; text-decoration:none;">💬 واتساب</a>
+            <a href="tel:0767169480" style="background:white; color:var(--green-dark); padding:0.5rem 1.2rem; border-radius:25px; font-size:0.85rem; font-weight:700; text-decoration:none; border:2px solid var(--green-pale);">📞 اتصل بنا</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex; align-items:center; gap:0.7rem; margin-bottom:0.5rem;">
+        <svg viewBox="0 0 42 42" width="42" height="42" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="flogoGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#c9a84c"/><stop offset="100%" style="stop-color:#f0d080"/></linearGradient></defs>
+          <circle cx="21" cy="21" r="20" fill="url(#flogoGrad)"/>
+          <ellipse cx="21" cy="14" rx="9" ry="4" fill="#1a4731" opacity="0.9"/>
+          <path d="M12 14 Q10 22 13 27 Q17 32 21 32 Q25 32 29 27 Q32 22 30 14 Z" fill="#1a4731" opacity="0.9"/>
+          <ellipse cx="21" cy="32" rx="5" ry="2" fill="#1a4731" opacity="0.7"/>
+          <ellipse cx="17" cy="19" rx="2" ry="4" fill="white" opacity="0.25" transform="rotate(-15,17,19)"/>
+        </svg>
+        <div>
+          <div style="color:white;font-weight:800;font-size:1.1rem;">دار الشفاء</div>
+          <div style="color:rgba(255,255,255,0.6);font-size:0.75rem;">للحجامة الإسلامية</div>
+        </div>
+      </div>
+      <p>مركزنا متخصص في الحجامة الإسلامية على الطريقة النبوية. نسعى لتقديم أفضل الخدمات الصحية الطبيعية في بيئة آمنة ومريحة.</p>
+      <div class="social-links">
+        <a class="social-link" href="#">📘</a>
+        <a class="social-link" href="#">📸</a>
+        <a class="social-link" href="#">🐦</a>
+        <a class="social-link" href="#">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#booking">احجز موعد</a></li>
+        <li><a href="#testimonials">التقييمات</a></li>
+        <li><a href="#blog">المدونة</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>خدماتنا</h4>
+      <ul>
+        <li><a href="#">الحجامة الجافة والرطبة</a></li>
+        <li><a href="#">الموكسا</a></li>
+        <li><a href="#">الكايروبراكتيك</a></li>
+        <li><a href="#">الفوطة النارية</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 دار الشفاء للحجامة الإسلامية — جميع الحقوق محفوظة</span>
+    <span>صُنع بـ 💚 للصحة والعافية</span>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a class="whatsapp-float" href="https://wa.me/212767169480" target="_blank" title="تواصل عبر واتساب">
+  <svg viewBox="0 0 32 32" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
+    <path fill="white" d="M16 0C7.163 0 0 7.163 0 16c0 2.822.736 5.472 2.023 7.775L0 32l8.436-2.007A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.748-1.833l-.483-.287-4.999 1.189 1.269-4.865-.316-.5A13.253 13.253 0 012.667 16C2.667 8.637 8.637 2.667 16 2.667S29.333 8.637 29.333 16 23.363 29.333 16 29.333zm7.27-9.946c-.399-.2-2.36-1.164-2.727-1.296-.366-.133-.633-.2-.9.2-.266.399-1.031 1.296-1.265 1.562-.233.267-.466.3-.865.1-.4-.2-1.687-.622-3.214-1.982-1.188-1.059-1.99-2.367-2.223-2.766-.233-.4-.025-.616.175-.815.18-.179.4-.466.6-.7.2-.233.267-.4.4-.666.133-.267.067-.5-.033-.7-.1-.2-.9-2.167-1.233-2.967-.325-.78-.655-.674-.9-.686l-.766-.013c-.267 0-.7.1-1.066.5-.367.4-1.4 1.367-1.4 3.333s1.433 3.867 1.633 4.133c.2.267 2.82 4.306 6.833 6.034.955.412 1.7.659 2.282.843.959.305 1.832.262 2.522.159.769-.115 2.36-.965 2.693-1.897.333-.933.333-1.733.233-1.9-.1-.166-.366-.266-.766-.466z"/>
+  </svg>
+</a>
+
+<!-- ARTICLE MODAL -->
+<div id="articleModal" style="display:none; position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); align-items:center; justify-content:center; padding:1rem;">
+  <div style="background:white; border-radius:24px; max-width:650px; width:100%; max-height:85vh; overflow-y:auto; position:relative; box-shadow:0 20px 60px rgba(0,0,0,0.3);">
+    <button onclick="closeArticle()" style="position:sticky; top:1rem; float:left; margin:1rem; background:var(--green-mist); border:none; width:36px; height:36px; border-radius:50%; font-size:1.2rem; cursor:pointer; color:var(--green-dark); display:flex; align-items:center; justify-content:center;">✕</button>
+    <div id="articleContent" style="padding:2rem 2rem 2.5rem; clear:both;"></div>
+  </div>
+</div>
+
+<script>
+  // Mobile Menu
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // Gender Tab
+  function setGender(el, gender) {
+    document.querySelectorAll('.gender-tab').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    const note = document.getElementById('womenNote');
+    note.classList.toggle('visible', gender === 'women');
+  }
+
+  // Scroll to booking
+  function scrollToBooking() {
+    document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // FAQ Toggle
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Booking Submit
+  function submitBooking() {
+    const name = document.getElementById('bookName').value;
+    const phone = document.getElementById('bookPhone').value;
+    if (!name || !phone) { alert('الرجاء ملء الاسم ورقم الهاتف'); return; }
+    const success = document.getElementById('bookingSuccess');
+    success.style.display = 'block';
+    setTimeout(() => success.style.display = 'none', 5000);
+  }
+
+  // Articles data
+  const articles = [
+    {
+      cat: '📖 الطب النبوي',
+      title: 'فضل الحجامة في السنة النبوية الشريفة',
+      date: 'رمضان 1446',
+      body: `<p style="margin-bottom:1rem; color:#3d5a3e; line-height:1.9;">الحجامة ليست مجرد علاج جسدي، بل هي سنة نبوية مباركة أوصى بها النبي ﷺ أمته وحثّها على اتباعها. وقد جاء في صحيح البخاري أن النبي ﷺ قال: «إنَّ أمثلَ ما تداويتُم به الحجامةُ والفَصدُ»، وهذا يدل على أن الحجامة من أفضل ما يُستشفى به.</p>
+      <p style="margin-bottom:1rem; color:#3d5a3e; line-height:1.9;">وقد اعتاد النبي ﷺ الاحتجام بنفسه، واحتجم في عدة مواضع من جسده الشريف، ودفع أجر الحجّام، مما يدل على إباحة هذه المهنة الشريفة وتشجيع الأمة عليها.</p>
+      <p style="margin-bottom:1rem; color:#3d5a3e; line-height:1.9;">وتتميز الحجامة في الإسلام بأنها علاج شامل — تُنقي الجسم من الدماء الفاسدة، وتُصفي الذهن، وتُهدئ النفس. وقد أكدت الأبحاث الحديثة أن لها تأثيرات إيجابية على الجهاز المناعي والدورة الدموية والجهاز العصبي.</p>
+      <div style="background:#d8f3dc; border-right:4px solid #2d6a4f; padding:1rem 1.2rem; border-radius:8px; margin-top:1.5rem; font-family:'Noto Naskh Arabic',serif; font-size:1rem; color:#1a4731; line-height:1.9;">«خيرُ ما تداويتُم به الحجامةُ» — رواه أبو داود وصححه الألباني</div>`
+    },
+    {
+      cat: '🔬 علوم صحية',
+      title: 'ما تقوله الدراسات العلمية الحديثة عن الحجامة',
+      date: 'شعبان 1446',
+      body: `<p style="margin-bottom:1rem; color:#3d5a3e; line-height:1.9;">أثبتت الدراسات العلمية المحكّمة في السنوات الأخيرة ما أخبرنا به الطب النبوي منذ أربعة عشر قرناً. فقد نشرت مجلات طبية عالمية أبحاثاً تُثبت فاعلية الحجامة في علاج طيف واسع من الأمراض المزمنة.</p>
+      <p style="margin-bottom:1rem; color:#3d5a3e; line-height:1.9;">تكشف الأبحاث أن الحجامة تعمل على تحفيز الجهاز الليمفاوي، وتقليل الالتهابات الداخلية، وتنشيط إنتاج خلايا الدم البيضاء. وقد وجدت دراسات أن المرضى الذين خضعوا لجلسات حجامة منتظمة سجّلوا تراجعاً ملحوظاً في معدلات الكوليسترول والضغط الشرياني.</p>
+      <ul style="margin:1rem 0 1rem 1.5rem; color:#3d5a3e; line-height:2; list-style:disc;">
+        <li>تخفيف الآلام المزمنة وآلام الظهر والعنق</li>
+        <li>تحسين جودة النوم وتقليل التوتر النفسي</li>
+        <li>دعم صحة الجهاز الهضمي والكبد</li>
+        <li>تعزيز الدورة الدموية وتغذية الأنسجة</li>
+        <li>مساعدة مرضى الروماتيزم والتهاب المفاصل</li>
+      </ul>
+      <p style="color:#3d5a3e; line-height:1.9;">إن الحجامة اليوم تُدرَّس في عدد من الجامعات الطبية، وتُمارَس في عيادات متخصصة في أوروبا وأمريكا وآسيا، دليلاً على أن ما أخبر به النبي ﷺ حقيقة علمية ثابتة.</p>`
+    },
+    {
+      cat: '💡 نصائح صحية',
+      title: 'كيف تستعد لجلسة الحجامة وما يجب فعله بعدها',
+      date: 'رجب 1446',
+      body: `<p style="margin-bottom:1.2rem; color:#3d5a3e; line-height:1.9;">الاستعداد الجيد لجلسة الحجامة يُضاعف فائدتها ويُسرّع التعافي. إليك دليلك الكامل من قبل الجلسة وأثناءها وبعدها:</p>
+      <div style="margin-bottom:1.2rem;">
+        <div style="background:#1a4731; color:#f0d080; font-weight:700; padding:0.5rem 1rem; border-radius:8px 8px 0 0; font-size:0.9rem;">✅ قبل الجلسة</div>
+        <div style="background:#d8f3dc; padding:1rem; border-radius:0 0 8px 8px; color:#3d5a3e; line-height:1.9; font-size:0.92rem;">تناول وجبة خفيفة قبل 2-3 ساعات — لا تأتِ صائماً. اشرب كمية كافية من الماء. تجنّب الأدوية المضادة للتخثر إلا باستشارة الطبيب. ارتدِ ملابس مريحة وفضفاضة.</div>
+      </div>
+      <div style="margin-bottom:1.2rem;">
+        <div style="background:#2d6a4f; color:#f0d080; font-weight:700; padding:0.5rem 1rem; border-radius:8px 8px 0 0; font-size:0.9rem;">🌿 أثناء الجلسة</div>
+        <div style="background:#d8f3dc; padding:1rem; border-radius:0 0 8px 8px; color:#3d5a3e; line-height:1.9; font-size:0.92rem;">استرخِ تماماً وتنفّس بعمق. أخبر المعالج بأي ألم غير عادي. ذكر الله وادعُ بالشفاء — الحالة الذهنية تؤثر إيجاباً على نتائج الجلسة.</div>
+      </div>
+      <div>
+        <div style="background:#52b788; color:white; font-weight:700; padding:0.5rem 1rem; border-radius:8px 8px 0 0; font-size:0.9rem;">💧 بعد الجلسة</div>
+        <div style="background:#d8f3dc; padding:1rem; border-radius:0 0 8px 8px; color:#3d5a3e; line-height:1.9; font-size:0.92rem;">اشرب الماء والعصائر الطبيعية بكثرة. تجنّب الاستحمام بالماء البارد لمدة 24 ساعة. احرص على الراحة في اليوم الأول. تجنّب الأطعمة الدسمة والمثيرة للبرود كالحليب البارد.</div>
+      </div>`
+    }
+  ];
+
+  function openArticle(idx) {
+    const a = articles[idx];
+    document.getElementById('articleContent').innerHTML = `
+      <div style="background:linear-gradient(135deg,#1a4731,#2d6a4f); border-radius:14px; padding:1.5rem; margin-bottom:1.5rem;">
+        <div style="color:rgba(255,255,255,0.7); font-size:0.8rem; margin-bottom:0.5rem;">${a.cat} &nbsp;·&nbsp; 📅 ${a.date}</div>
+        <h2 style="color:white; font-size:1.3rem; font-weight:800; line-height:1.4;">${a.title}</h2>
+      </div>
+      <div>${a.body}</div>
+      <div style="margin-top:2rem; text-align:center;">
+        <a href="#booking" onclick="closeArticle(); scrollToBooking();" style="background:linear-gradient(135deg,#c9a84c,#b8952a); color:#1a4731; padding:0.8rem 2rem; border-radius:30px; font-weight:800; text-decoration:none; display:inline-block;">🗓️ احجز موعدك الآن</a>
+      </div>
+    `;
+    const modal = document.getElementById('articleModal');
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeArticle() {
+    document.getElementById('articleModal').style.display = 'none';
+    document.body.style.overflow = '';
+  }
+  document.getElementById('articleModal').addEventListener('click', function(e) {
+    if (e.target === this) closeArticle();
+  });
+
+  // Image Preview - About
+  function previewImage(input, containerId) {
+    if (!input.files || !input.files[0]) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      const container = document.getElementById(containerId);
+      container.innerHTML = `<img src="${e.target.result}" style="width:100%;height:100%;object-fit:cover;border-radius:20px;">`;
+    };
+    reader.readAsDataURL(input.files[0]);
+  }
+
+  // Image Preview - Service Cards & Blog
+  function previewServiceImg(input, containerId) {
+    if (!input.files || !input.files[0]) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      const container = document.getElementById(containerId);
+      const oldInput = container.querySelector('input[type="file"]');
+      container.innerHTML = `<img src="${e.target.result}" style="width:100%;height:100%;object-fit:cover;">`;
+      container.appendChild(oldInput);
+    };
+    reader.readAsDataURL(input.files[0]);
+  }
+
+  // Scroll Animations
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Set min date for booking
+  const today = new Date().toISOString().split('T')[0];
+  document.getElementById('bookDate').min = today;
+  document.getElementById('bookDate').value = today;
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('.navbar');
+    nav.style.boxShadow = window.scrollY > 50 
+      ? '0 4px 30px rgba(26,71,49,0.4)' 
+      : '0 2px 20px rgba(26,71,49,0.25)';
+  });
+</script>
+</body>
+</html>
